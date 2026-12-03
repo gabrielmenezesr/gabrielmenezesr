@@ -9,6 +9,7 @@ Belo Horizonte, MG — Brasil
 <br />
 
 [![Site](https://img.shields.io/badge/BMC_Capital-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bmccapital.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-menezes-618a66321/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabrielmenezesr_/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/menezinnntc)
 
