@@ -1,41 +1,58 @@
-<div>
-<img align="center" alt="Header" src="https://github.com/gabrielmenezesr/gabrielmenezesr/blob/main/img/banner.png.png"/>
+<div align="center">
+
+# Gabriel Menezes
+
+**Sócio-proprietário na [BMC Capital Partners](https://bmccapital.com.br) · Tecnologia, Web e Soluções Digitais**
+
+Belo Horizonte, MG — Brasil
+
+<br />
+
+[![Site](https://img.shields.io/badge/BMC_Capital-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bmccapital.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabrielmenezesr_/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/menezinnntc)
+
 </div>
 
------
-</div>
-<div align="justify">
-<i><b>Olá</b> :wave:, Sou o Gabriel Menezes, tenho 23 anos, moro em BH e sou programador iniciante, sócio proprietário da empresa <a href="https://grupobmccapital.com.br/" target="_blank">BMC CAPITAL PARTNERS</a>.
-</div>
+---
 
+### Sobre mim
 
-----
+Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo produtos web e sistemas voltados para o mercado financeiro e operações da **[BMC Capital Partners](https://bmccapital.com.br)**.
 
- <div align="center">
-<table>
-<tr>
- <td align="center" colspan="11"></td>
-</tr> 
-<tr>
-<td><a href="mailto:gabrielmenezesrezende@gmail.com" target="_blank"><img src="https://github.com/gabrielmenezesr/gabrielmenezesr/blob/main/img/gmail3.png" width="50px" height="50px"/></a> 
- <td><a href="https://wa.me/5531989354323" target="_blank"><img src="https://github.com/gabrielmenezesr/gabrielmenezesr/blob/main/img/wpp2.png" width="50px" height="50px"/>
-  <td><a href="https://www.instagram.com/gabrielmenezesr_/" target="_blank"><img src="https://github.com/gabrielmenezesr/gabrielmenezesr/blob/main/img/insta2.png" width="50px" height="50px"/></a>
-   <td><a href="https://steamcommunity.com/id/labestianegrazero/" target="_blank"><img src="https://github.com/gabrielmenezesr/gabrielmenezesr/blob/main/img/steam2.png" width="50px" height="50px"/></a>
-<tr>
- <td align="center" colspan="11"></td>
-</tr> 
-</table>
+- Construção e manutenção de interfaces web rápidas, limpas e em produção
+- Foco em performance, organização de código e entrega prática de valor para o negócio
+- Evolução contínua em desenvolvimento web, arquitetura de software e automação
 
+---
 
-----
-<img height="20" alt="GIF" src="https://github.com/joaopauloaramuni/joaopauloaramuni/blob/main/img/graphic.gif?raw=true"/>GitHub Stats:
+### Stack & Ferramentas
 
-<div>
-<img align="right" alt="GitHub Details" width="420px" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielmenezesr&theme=github_dark"/>
-<!--- <img alt="GitHub Commits" width="200px" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gabrielmenezesr&theme=github_dark"/> -->
-<img alt="GitHub Stats" width="200px" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmenezesr&theme=github_dark"/>
-<img alt="GitHub Top Langs" width="200px" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark"/>
-   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=gabrielmenezesr&langs_count=10&show_icons=true&locale=en&layout=compact&theme=light" alt="Gift's language" height="192px"  width="500px"/>
-</div>
-----
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
+---
+
+### Destaque Público
+
+- **[`bmc-capital-site`](https://github.com/gabrielmenezesr/bmc-capital-site)** — Site institucional em produção da BMC Capital Partners ([bmccapital.com.br](https://bmccapital.com.br)), desenvolvido em HTML, CSS e JavaScript com deploy na Cloudflare Workers e scripts de versionamento/verificação.
+
+---
+
+### Atividade no GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielmenezesr&theme=github_dark" alt="Detalhes do perfil de Gabriel Menezes" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmenezesr&theme=github_dark" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark" alt="Linguagens por repositório" />
+</p>
