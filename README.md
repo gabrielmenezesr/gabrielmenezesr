@@ -45,6 +45,7 @@ Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo p
 ### Destaque Público
 
 - **[`bmc-capital-site`](https://github.com/gabrielmenezesr/bmc-capital-site)** — Site institucional em produção da BMC Capital Partners ([bmccapital.com.br](https://bmccapital.com.br)), desenvolvido em HTML, CSS e JavaScript com deploy na Cloudflare Workers e scripts de versionamento/verificação.
+- **[gabriel-links](https://github.com/gabrielmenezesr/gabriel-links)** — Meu cartão de visitas digital. [Ver a página no GitHub Pages](https://gabrielmenezesr.github.io/gabriel-links/).
 
 ---
 
@@ -54,6 +55,6 @@ Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo p
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielmenezesr&theme=github_dark" alt="Detalhes do perfil de Gabriel Menezes" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmenezesr&theme=github_dark" alt="Estatísticas do GitHub" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark" alt="Linguagens por repositório" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmenezesr&theme=github_dark" alt="Estatísticas do GitHub" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark" alt="Linguagens por repositório" width="48%" />
 </p>
