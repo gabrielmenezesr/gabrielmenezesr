@@ -55,6 +55,5 @@ Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo p
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gabrielmenezesr&theme=github_dark" alt="Detalhes do perfil de Gabriel Menezes" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielmenezesr&theme=github_dark" alt="Estatísticas do GitHub" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark" alt="Linguagens por repositório" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielmenezesr&theme=github_dark" alt="Linguagens por repositório" />
 </p>
