@@ -33,6 +33,7 @@ Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo p
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
@@ -45,7 +46,9 @@ Atuo na interseção entre **negócios e tecnologia**, construindo e evoluindo p
 ### Destaque Público
 
 - **[`bmc-capital-site`](https://github.com/gabrielmenezesr/bmc-capital-site)** — Site institucional em produção da BMC Capital Partners ([bmccapital.com.br](https://bmccapital.com.br)), desenvolvido em HTML, CSS e JavaScript com deploy na Cloudflare Workers e scripts de versionamento/verificação.
-- **[`gabriel-links`](https://github.com/gabrielmenezesr/gabriel-links)** — Meu cartão de visitas digital. [Ver a página no GitHub Pages](https://gabrielmenezesr.github.io/gabriel-links/).
+- **[`financas-web-tools`](https://github.com/gabrielmenezesr/financas-web-tools)** — Suíte aberta (MIT) com 7 calculadoras financeiras 100% no navegador: juros compostos (Cenário A/B), taxas equivalentes, desconto comercial, SAC vs. Price, dias úteis BR, CDB vs. LCI/LCA (IR/IOF) e Inflação & Juro Real. [Abrir demo ao vivo](https://gabrielmenezesr.github.io/financas-web-tools/).
+- **[`utilitarios-br`](https://github.com/gabrielmenezesr/utilitarios-br)** — Caixa aberta (MIT) de ferramentas brasileiras offline no navegador: boleto FEBRABAN (47d pós-2025), leitor local de XML de NF-e, CNPJ alfanumérico, chave SEFAZ 44d, JSON/XML, valor por extenso BRL e Dev & Segurança. [Abrir demo ao vivo](https://gabrielmenezesr.github.io/utilitarios-br/).
+- **[`gabriel-links`](https://github.com/gabrielmenezesr/gabriel-links)** — Cartão de visitas digital minimalista (MIT) em HTML, CSS e JavaScript puros. [Abrir página no GitHub Pages](https://gabrielmenezesr.github.io/gabriel-links/).
 
 ---
 
